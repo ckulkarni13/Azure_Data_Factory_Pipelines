@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><xmi:XMI xmlns:xmi="http://www.omg.org/XMI" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.relational="http:///orgomg/cwm/resource/relational.ecore" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmi:version="2.0">
+  <TalendMetadata:DatabaseConnection AdditionalParams="context.target_ssms_AdditionalParams" ContextId="_hVfVEOSVEe6xd4N_ksHfNQ" ContextMode="true" DatabaseType="Microsoft SQL Server" DatasourceName="" DbmsId="id_MSSQL" DriverClass="com.microsoft.sqlserver.jdbc.SQLServerDriver" FileFieldName="" NullChar="" Password="context.target_ssms_Password" Port="context.target_ssms_Port" ProductId="SQL_SERVER" SID="context.target_ssms_Database" SQLMode="false" ServerName="context.target_ssms_Server" SqlSynthax="" StandardSQL="true" StringQuote="" URL="jdbc:sqlserver://PRANITEE:1433;DatabaseName=json_demo;" UiSchema="context.target_ssms_Schema" Username="context.target_ssms_Login" contextName="Default" dataPackage="_jHO_gOSVEe6xd4N_ksHfNQ" dbVersionString="MSSQL_PROP" id="_UTbM8OSVEe6xd4N_ksHfNQ" label="target_ssms" name="target_ssms" supportNLS="false" xmi:id="_jEvsMOSVEe6xd4N_ksHfNQ">
+    <taggedValue tag="Is Conn Need Reload" value="false" xmi:id="_jEvsMeSVEe6xd4N_ksHfNQ"/>
+    <taggedValue tag="package filter" value="" xmi:id="_jFi9cOSVEe6xd4N_ksHfNQ"/>
+    <taggedValue tag="Status" value="" xmi:id="_jFt8kOSVEe6xd4N_ksHfNQ"/>
+    <taggedValue tag="Version" value="0.1" xmi:id="_jFt8keSVEe6xd4N_ksHfNQ"/>
+    <taggedValue tag="Purpose" value="" xmi:id="_jFt8kuSVEe6xd4N_ksHfNQ"/>
+    <taggedValue tag="Description" value="" xmi:id="_jFt8k-SVEe6xd4N_ksHfNQ"/>
+    <taggedValue tag="Author" value="" xmi:id="_jFt8lOSVEe6xd4N_ksHfNQ"/>
+    <taggedValue tag="otherParameter" xmi:id="_jFt8leSVEe6xd4N_ksHfNQ"/>
+    <taggedValue tag="DB ProductName" value="Microsoft SQL Server" xmi:id="_jF8mEOSVEe6xd4N_ksHfNQ"/>
+    <taggedValue tag="DB ProductVersion" value="16.00.1000" xmi:id="_jF8mEeSVEe6xd4N_ksHfNQ"/>
+    <taggedValue tag="DB IdentifierQuoteString" value="&quot;" xmi:id="_jF8mEuSVEe6xd4N_ksHfNQ"/>
+    <parameters key="CONN_PARA_KEY_USERNAME" value="context.target_ssms_Login" xmi:id="_jEvsMuSVEe6xd4N_ksHfNQ"/>
+  </TalendMetadata:DatabaseConnection>
+  <orgomg.cwm.resource.relational:Catalog dataManager="_jEvsMOSVEe6xd4N_ksHfNQ" name="json_demo" xmi:id="_jHO_gOSVEe6xd4N_ksHfNQ">
+    <ownedElement name="dbo" xmi:id="_jHO_geSVEe6xd4N_ksHfNQ" xsi:type="orgomg.cwm.resource.relational:Schema"/>
+  </orgomg.cwm.resource.relational:Catalog>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#" Id="_5ab516ae-340a-4bfb-b2a7-610092e5e760"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha512"/><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>sjfLPKNuLcjpfry8aO42OYk4EvX+024ONZ9zxN68MtwvI7guScR9zfXKOhkXZCBF8v85+QLlCMX0&#13;
+MM7yGaMn0w==</DigestValue></Reference><Reference Type="http://www.w3.org/2000/09/xmldsig#SignatureProperties" URI="#_34226fa7-7096-4a47-99a2-4edad34a4c26"><Transforms><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>sWhBLz7ZbLs59XvdHnBQxqtWEyzvXIW6tReGtERi3unWOzEIft/mqGLyo/e1w4YAA7zZ5KqXOMvo&#13;
+rixQCzlX/g==</DigestValue></Reference></SignedInfo><SignatureValue>Nk2h+1OWWmtbn7YmhQ3vz10R5CoIoi2Rxc+L7z/sscca3uV12CV4MB4ktGtHyKKGOnd5XoY1oGrO&#13;
+8nB9Re5WA83i37nR1eWwr4gjQPdXUQYSX1cuyGvpZkkirgC2LUr45QgFAzpH3O7K6fUVuIhnMDio&#13;
+X4O3GYySxIUwvAuJRnE26jXegapOXGOsB6hIhojr6LQTMcrfenmxBblLZaGcQQf+dTK9P9SC6It0&#13;
+frFtlybqZM8dIXzCVFMQGt+d9ScqTl/Ron25I6kBKRRw4T0QrhI5d24P198yPW/gTgvcx1hghWpG&#13;
+BAA5mbom2zl4CSonkX1p9L0KIE4LkCgGOEdMtA==</SignatureValue><KeyInfo><X509Data><X509SubjectName>C=FR,ST=Paris,L=Paris,O=Talend Inc.,OU=R&amp;D,CN=Talend Code Signing certificate</X509SubjectName><X509Certificate>MIIFADCCAuigAwIBAgIIA2OsD6bRyj0wDQYJKoZIhvcNAQELBQAwgY0xCzAJBgNVBAYTAkZSMQ4w&#13;
+DAYDVQQIEwVQYXJpczEOMAwGA1UEBxMFUGFyaXMxFDASBgNVBAoTC1RhbGVuZCBJbmMuMQwwCgYD&#13;
+VQQLDANSJkQxFjAUBgNVBAMMDVRhbGVuZCBSJkQgQ0ExIjAgBgkqhkiG9w0BCQEWE3NlY3VyaXR5&#13;
+QHRhbGVuZC5jb20wHhcNMTkwNjAzMDgxODIwWhcNMjkwNjAzMDAwMDAwWjB7MSgwJgYDVQQDEx9U&#13;
+YWxlbmQgQ29kZSBTaWduaW5nIGNlcnRpZmljYXRlMQwwCgYDVQQLDANSJkQxFDASBgNVBAoTC1Rh&#13;
+bGVuZCBJbmMuMQ4wDAYDVQQHEwVQYXJpczEOMAwGA1UECBMFUGFyaXMxCzAJBgNVBAYTAkZSMIIB&#13;
+IjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAp5TMF8BmRt8dY51t9kIDdDkoOKVVytJN2gn2&#13;
+DhMGi8hzpUofNDykJDhe9SPqyJdGZ6o/h7laTA0/CivKyPT1OJQ9E2gMHKs8cTZM/cO2w0Atlqkl&#13;
+alIxepol0DNnUtmECVBqdnVsJesfmdoeptxgJAtxYbquFsTsrATNY2cscXpwmOca/Ewip48WQLFx&#13;
+e5s067jaIsAQGRIqpIup3bOtWBySrtImJ40lQCPeEcl96qzkv3utaVaNc3ukkhYkCDbMbK8NVd1B&#13;
+CVeeIBAe+n/SdpHH20o+6eIiZecsBGDLwlTYrFvuVqAa6xI7y8Vdz6irjPAVBEtG/iOc782aJ/lZ&#13;
+TwIDAQABo3UwczAMBgNVHRMBAf8EAjAAMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEF&#13;
+BQcDAzAdBgNVHQ4EFgQUGdfzQEbjQnANq28sfhEMTx+rsOcwHwYDVR0jBBgwFoAU530Lcvy1gZnG&#13;
+gCvZLOyCczK1qPcwDQYJKoZIhvcNAQELBQADggIBAEr22wnaQwZm2dhbUCqD+qZpTq2AF/tzxqAM&#13;
+eL/CiTjPbTblS4SNNwCKvTgMe9ucpUbenXmK7xE+DU9dN4om+t3VHbkOLQVyuLcd2WGsy7ZGwRvA&#13;
+f+TFwLbwjyTukOGm6Sd1qyZgvCPzBsKnft6vscvGy2yEpmFCeHJyBP8pvchg607zguRdNbkGYZXw&#13;
+G6jNipAbTtzdPTFKKr1bEf0sUGqMrlZIMPjflh2Vewu8ImNdX5IZdvBD6DdFVOC5wqV6u+W9ukE/&#13;
+mXZxDBYNl2AF7FTh04ucEVN3mHv7m2L0uFvUlhxchcagJhJsdQG+A0LVCemHbp6CSNQJx02KxqUG&#13;
+hakvpzhOyLo91h8YAQrEZJdNuKA8IYmBrFZQZDCz0uywKSyFfzPyJhvxylCLG/iDPPfE0VWcrMJ/&#13;
+WQJly/2XPg/NBCTF3pSKS0kCiA7PeaI3cWkMYYA3PMwYDvzqs1opBRglG7ikj0bQxSm3lcjMuuvW&#13;
+gBRksFKjP3K/nztsjSoYITOM9jR29ReIL3v0E8RbAFwA2RGq6Dxd0ixfbucMesy5Gnr8tfYy6rW+&#13;
+qSQqd3ah4+PSzBNVwIB4ytpdrG3SlhCI2i2Th8ek8Sjsaquh9qPAerWNd2+84HWOOGj1Xe1qc6vg&#13;
+qqu6JoK9EXKDiwBqDVkueIa+MhamE1VDnhn2pPui</X509Certificate></X509Data></KeyInfo><Object><SignatureProperties><SignatureProperty Id="_34226fa7-7096-4a47-99a2-4edad34a4c26" Target="#_5ab516ae-340a-4bfb-b2a7-610092e5e760"><Timestamp>2024-03-17 19:35:45</Timestamp></SignatureProperty></SignatureProperties></Object></Signature></xmi:XMI>

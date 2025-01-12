@@ -1,0 +1,6 @@
+selected resource name:		pipeline1
+selected resource type:		pipeline
+factory name:			dfspring7370ck
+factory location:		eastus
+subscription id:		b9f49cd1-9d6c-4e0c-9fd3-578389db4bd0
+time of download (UTC):		Sun, 03 Mar 2024 22:50:44 GMT

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><xmi:XMI xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" xmi:version="2.0">
+  <talendfile:ContextType confirmationNeeded="false" hide="false" name="Default" xmi:id="_hWGZEOSVEe6xd4N_ksHfNQ">
+    <contextParameter comment="" name="target_ssms_Database" prompt="target_ssms_Database?" promptNeeded="false" repositoryContextId="" type="id_String" value="json_demo" xmi:id="_hWGZEeSVEe6xd4N_ksHfNQ"/>
+    <contextParameter comment="" name="target_ssms_Login" prompt="target_ssms_Login?" promptNeeded="false" repositoryContextId="" type="id_String" value="damg7370" xmi:id="_hWGZEuSVEe6xd4N_ksHfNQ"/>
+    <contextParameter comment="" name="target_ssms_Port" prompt="target_ssms_Port?" promptNeeded="false" repositoryContextId="" type="id_String" value="1433" xmi:id="_hWGZE-SVEe6xd4N_ksHfNQ"/>
+    <contextParameter comment="" name="target_ssms_Server" prompt="target_ssms_Server?" promptNeeded="false" repositoryContextId="" type="id_String" value="PRANITEE" xmi:id="_hWGZFOSVEe6xd4N_ksHfNQ"/>
+    <contextParameter comment="" name="target_ssms_Password" prompt="target_ssms_Password?" promptNeeded="false" repositoryContextId="" type="id_Password" value="enc:system.encryption.key.v1:Xl6j8KLxbDC/7oAa93YHI3HoPZ0r86SwHSOdy2wuaTcb/Jrn" xmi:id="_hWGZFeSVEe6xd4N_ksHfNQ"/>
+    <contextParameter comment="" name="target_ssms_AdditionalParams" prompt="target_ssms_AdditionalParams?" promptNeeded="false" repositoryContextId="" type="id_String" value="" xmi:id="_hWGZFuSVEe6xd4N_ksHfNQ"/>
+    <contextParameter comment="" name="target_ssms_Schema" prompt="target_ssms_Schema?" promptNeeded="false" repositoryContextId="" type="id_String" value="dbo" xmi:id="_hWGZF-SVEe6xd4N_ksHfNQ"/>
+  </talendfile:ContextType>
+  <talendfile:ContextType confirmationNeeded="false" hide="false" name="dev" xmi:id="_hWGZGOSVEe6xd4N_ksHfNQ">
+    <contextParameter comment="" name="target_ssms_Database" prompt="target_ssms_Database?" promptNeeded="false" repositoryContextId="" type="id_String" value="json_demo" xmi:id="_hWGZGeSVEe6xd4N_ksHfNQ"/>
+    <contextParameter comment="" name="target_ssms_Login" prompt="target_ssms_Login?" promptNeeded="false" repositoryContextId="" type="id_String" value="damg7370" xmi:id="_hWGZGuSVEe6xd4N_ksHfNQ"/>
+    <contextParameter comment="" name="target_ssms_Port" prompt="target_ssms_Port?" promptNeeded="false" repositoryContextId="" type="id_String" value="1433" xmi:id="_hWGZG-SVEe6xd4N_ksHfNQ"/>
+    <contextParameter comment="" name="target_ssms_Server" prompt="target_ssms_Server?" promptNeeded="false" repositoryContextId="" type="id_String" value="PRANITEE" xmi:id="_hWGZHOSVEe6xd4N_ksHfNQ"/>
+    <contextParameter comment="" name="target_ssms_Password" prompt="target_ssms_Password?" promptNeeded="false" repositoryContextId="" type="id_Password" value="enc:system.encryption.key.v1:Wb3xr3oqmxtfmVMn3Z1rgXGh/FlEj5KJhV8HOTFpAaJOVOUg" xmi:id="_hWGZHeSVEe6xd4N_ksHfNQ"/>
+    <contextParameter comment="" name="target_ssms_AdditionalParams" prompt="target_ssms_AdditionalParams?" promptNeeded="false" repositoryContextId="" type="id_String" value="" xmi:id="_hWGZHuSVEe6xd4N_ksHfNQ"/>
+    <contextParameter comment="" name="target_ssms_Schema" prompt="target_ssms_Schema?" promptNeeded="false" repositoryContextId="" type="id_String" value="dbo" xmi:id="_hWGZH-SVEe6xd4N_ksHfNQ"/>
+  </talendfile:ContextType>
+  <talendfile:ContextType confirmationNeeded="false" hide="false" name="prod" xmi:id="_hWGZIOSVEe6xd4N_ksHfNQ">
+    <contextParameter comment="" name="target_ssms_Database" prompt="target_ssms_Database?" promptNeeded="false" repositoryContextId="" type="id_String" value="json_demo" xmi:id="_hWGZIeSVEe6xd4N_ksHfNQ"/>
+    <contextParameter comment="" name="target_ssms_Login" prompt="target_ssms_Login?" promptNeeded="false" repositoryContextId="" type="id_String" value="damg7370" xmi:id="_hWGZIuSVEe6xd4N_ksHfNQ"/>
+    <contextParameter comment="" name="target_ssms_Port" prompt="target_ssms_Port?" promptNeeded="false" repositoryContextId="" type="id_String" value="1433" xmi:id="_hWGZI-SVEe6xd4N_ksHfNQ"/>
+    <contextParameter comment="" name="target_ssms_Server" prompt="target_ssms_Server?" promptNeeded="false" repositoryContextId="" type="id_String" value="PRANITEE" xmi:id="_hWGZJOSVEe6xd4N_ksHfNQ"/>
+    <contextParameter comment="" name="target_ssms_Password" prompt="target_ssms_Password?" promptNeeded="false" repositoryContextId="" type="id_Password" value="enc:system.encryption.key.v1:YJRkwDm7vik9OYX7ZJVhVFKSQ9pSyLMK3tm1FConLXunNWsg" xmi:id="_hWGZJeSVEe6xd4N_ksHfNQ"/>
+    <contextParameter comment="" name="target_ssms_AdditionalParams" prompt="target_ssms_AdditionalParams?" promptNeeded="false" repositoryContextId="" type="id_String" value="" xmi:id="_hWGZJuSVEe6xd4N_ksHfNQ"/>
+    <contextParameter comment="" name="target_ssms_Schema" prompt="target_ssms_Schema?" promptNeeded="false" repositoryContextId="" type="id_String" value="dbo" xmi:id="_hWGZJ-SVEe6xd4N_ksHfNQ"/>
+  </talendfile:ContextType>
+  <talendfile:ContextType confirmationNeeded="false" hide="false" name="test" xmi:id="_hWGZKOSVEe6xd4N_ksHfNQ">
+    <contextParameter comment="" name="target_ssms_Database" prompt="target_ssms_Database?" promptNeeded="false" repositoryContextId="" type="id_String" value="json_demo" xmi:id="_hWGZKeSVEe6xd4N_ksHfNQ"/>
+    <contextParameter comment="" name="target_ssms_Login" prompt="target_ssms_Login?" promptNeeded="false" repositoryContextId="" type="id_String" value="damg7370" xmi:id="_hWGZKuSVEe6xd4N_ksHfNQ"/>
+    <contextParameter comment="" name="target_ssms_Port" prompt="target_ssms_Port?" promptNeeded="false" repositoryContextId="" type="id_String" value="1433" xmi:id="_hWGZK-SVEe6xd4N_ksHfNQ"/>
+    <contextParameter comment="" name="target_ssms_Server" prompt="target_ssms_Server?" promptNeeded="false" repositoryContextId="" type="id_String" value="PRANITEE" xmi:id="_hWGZLOSVEe6xd4N_ksHfNQ"/>
+    <contextParameter comment="" name="target_ssms_Password" prompt="target_ssms_Password?" promptNeeded="false" repositoryContextId="" type="id_Password" value="enc:system.encryption.key.v1:duvx01gKcqiXHAW1pa4YWEYUsGph3C0JYOr8ExUJaeM82H/E" xmi:id="_hWGZLeSVEe6xd4N_ksHfNQ"/>
+    <contextParameter comment="" name="target_ssms_AdditionalParams" prompt="target_ssms_AdditionalParams?" promptNeeded="false" repositoryContextId="" type="id_String" value="" xmi:id="_hWGZLuSVEe6xd4N_ksHfNQ"/>
+    <contextParameter comment="" name="target_ssms_Schema" prompt="target_ssms_Schema?" promptNeeded="false" repositoryContextId="" type="id_String" value="dbo" xmi:id="_hWGZL-SVEe6xd4N_ksHfNQ"/>
+  </talendfile:ContextType>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#" Id="_52bfd01a-aaa3-4cc4-84a8-af0feb2a44b2"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha512"/><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>LMqeYeObX3wMadyMBUi9CzYlDhAGiNVCr1QY5ZaYzOVG4NSqH2heTA6rmJqby7mvtJ9gGkMJG7ae&#13;
+0cGTilUpVg==</DigestValue></Reference><Reference Type="http://www.w3.org/2000/09/xmldsig#SignatureProperties" URI="#_9efd2041-c622-4ac0-b2a9-40fbe27055d7"><Transforms><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>N1dKtu+J9gLhQ3wuBUW8XInzB7FxDYFz+jjEuyDNlE6mi9YLkVPTBXkH3P0BZHGeusC4lLG1yj/y&#13;
+J2j1oXB0sw==</DigestValue></Reference></SignedInfo><SignatureValue>NrZpegudZd9Yj/hvk9tweM+FtgI2YAGhdH0d6hVsSVaEzvfdPMv2ffOXfEpefoNWbbPTKdJ9Ii1a&#13;
+Vd/Wj536IfUDh2FT5kl/Ql9HlMnEkKto82W2TgTAf3AmagXQrlewCq7jaSisflRzu2IHSMASjmRI&#13;
+aMbUIPIhoI3GmXhZqeK40VKMwLQ5fCQaQxWncoes5WAnwPmcBQFbdl/Rd/mDf4j+sW6sOy2RwlzC&#13;
+TE/jUX5Cc1K8QloWGoihNz+emIT2UHTJ2eZwlcdnWuWPvbzIHja6VzN/Il7d/quMAP9IXLF3YjSF&#13;
+JV+r89G7B0gMsQTSZno7JcVEq5rp3JO+pHI/iw==</SignatureValue><KeyInfo><X509Data><X509SubjectName>C=FR,ST=Paris,L=Paris,O=Talend Inc.,OU=R&amp;D,CN=Talend Code Signing certificate</X509SubjectName><X509Certificate>MIIFADCCAuigAwIBAgIIA2OsD6bRyj0wDQYJKoZIhvcNAQELBQAwgY0xCzAJBgNVBAYTAkZSMQ4w&#13;
+DAYDVQQIEwVQYXJpczEOMAwGA1UEBxMFUGFyaXMxFDASBgNVBAoTC1RhbGVuZCBJbmMuMQwwCgYD&#13;
+VQQLDANSJkQxFjAUBgNVBAMMDVRhbGVuZCBSJkQgQ0ExIjAgBgkqhkiG9w0BCQEWE3NlY3VyaXR5&#13;
+QHRhbGVuZC5jb20wHhcNMTkwNjAzMDgxODIwWhcNMjkwNjAzMDAwMDAwWjB7MSgwJgYDVQQDEx9U&#13;
+YWxlbmQgQ29kZSBTaWduaW5nIGNlcnRpZmljYXRlMQwwCgYDVQQLDANSJkQxFDASBgNVBAoTC1Rh&#13;
+bGVuZCBJbmMuMQ4wDAYDVQQHEwVQYXJpczEOMAwGA1UECBMFUGFyaXMxCzAJBgNVBAYTAkZSMIIB&#13;
+IjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAp5TMF8BmRt8dY51t9kIDdDkoOKVVytJN2gn2&#13;
+DhMGi8hzpUofNDykJDhe9SPqyJdGZ6o/h7laTA0/CivKyPT1OJQ9E2gMHKs8cTZM/cO2w0Atlqkl&#13;
+alIxepol0DNnUtmECVBqdnVsJesfmdoeptxgJAtxYbquFsTsrATNY2cscXpwmOca/Ewip48WQLFx&#13;
+e5s067jaIsAQGRIqpIup3bOtWBySrtImJ40lQCPeEcl96qzkv3utaVaNc3ukkhYkCDbMbK8NVd1B&#13;
+CVeeIBAe+n/SdpHH20o+6eIiZecsBGDLwlTYrFvuVqAa6xI7y8Vdz6irjPAVBEtG/iOc782aJ/lZ&#13;
+TwIDAQABo3UwczAMBgNVHRMBAf8EAjAAMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEF&#13;
+BQcDAzAdBgNVHQ4EFgQUGdfzQEbjQnANq28sfhEMTx+rsOcwHwYDVR0jBBgwFoAU530Lcvy1gZnG&#13;
+gCvZLOyCczK1qPcwDQYJKoZIhvcNAQELBQADggIBAEr22wnaQwZm2dhbUCqD+qZpTq2AF/tzxqAM&#13;
+eL/CiTjPbTblS4SNNwCKvTgMe9ucpUbenXmK7xE+DU9dN4om+t3VHbkOLQVyuLcd2WGsy7ZGwRvA&#13;
+f+TFwLbwjyTukOGm6Sd1qyZgvCPzBsKnft6vscvGy2yEpmFCeHJyBP8pvchg607zguRdNbkGYZXw&#13;
+G6jNipAbTtzdPTFKKr1bEf0sUGqMrlZIMPjflh2Vewu8ImNdX5IZdvBD6DdFVOC5wqV6u+W9ukE/&#13;
+mXZxDBYNl2AF7FTh04ucEVN3mHv7m2L0uFvUlhxchcagJhJsdQG+A0LVCemHbp6CSNQJx02KxqUG&#13;
+hakvpzhOyLo91h8YAQrEZJdNuKA8IYmBrFZQZDCz0uywKSyFfzPyJhvxylCLG/iDPPfE0VWcrMJ/&#13;
+WQJly/2XPg/NBCTF3pSKS0kCiA7PeaI3cWkMYYA3PMwYDvzqs1opBRglG7ikj0bQxSm3lcjMuuvW&#13;
+gBRksFKjP3K/nztsjSoYITOM9jR29ReIL3v0E8RbAFwA2RGq6Dxd0ixfbucMesy5Gnr8tfYy6rW+&#13;
+qSQqd3ah4+PSzBNVwIB4ytpdrG3SlhCI2i2Th8ek8Sjsaquh9qPAerWNd2+84HWOOGj1Xe1qc6vg&#13;
+qqu6JoK9EXKDiwBqDVkueIa+MhamE1VDnhn2pPui</X509Certificate></X509Data></KeyInfo><Object><SignatureProperties><SignatureProperty Id="_9efd2041-c622-4ac0-b2a9-40fbe27055d7" Target="#_52bfd01a-aaa3-4cc4-84a8-af0feb2a44b2"><Timestamp>2024-03-17 19:35:33</Timestamp></SignatureProperty></SignatureProperties></Object></Signature></xmi:XMI>

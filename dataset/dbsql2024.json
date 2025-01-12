@@ -1,0 +1,58 @@
+{
+    "name": "dbsql2024",
+    "properties": {
+        "linkedServiceName": {
+            "referenceName": "ls_sqldb2024",
+            "type": "LinkedServiceReference"
+        },
+        "parameters": {
+            "Table_Name": {
+                "type": "string"
+            }
+        },
+        "annotations": [],
+        "type": "AzureSqlTable",
+        "schema": [
+            {
+                "name": "License_Issue_D",
+                "type": "datetime",
+                "precision": 23,
+                "scale": 3
+            },
+            {
+                "name": "License_Number",
+                "type": "int",
+                "precision": 10
+            },
+            {
+                "name": "Animal_Name",
+                "type": "varchar"
+            },
+            {
+                "name": "Species",
+                "type": "varchar"
+            },
+            {
+                "name": "Primary_Breed",
+                "type": "varchar"
+            },
+            {
+                "name": "Secondary_Breed",
+                "type": "varchar"
+            },
+            {
+                "name": "ZIP_Code",
+                "type": "int",
+                "precision": 10
+            }
+        ],
+        "typeProperties": {
+            "schema": "dbo",
+            "table": {
+                "value": "@dataset().Table_Name",
+                "type": "Expression"
+            }
+        }
+    },
+    "type": "Microsoft.DataFactory/factories/datasets"
+}

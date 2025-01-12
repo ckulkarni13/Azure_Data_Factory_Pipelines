@@ -1,0 +1,17 @@
+{
+  "itemId" : "_rzxZMOSSEe6xd4N_ksHfNQ",
+  "contextList" : [ {
+    "contextName" : "Default",
+    "repoId" : "_m_9r8OSSEe6xd4N_ksHfNQ",
+    "parameterList" : [ {
+      "id" : "_nAvIAeSSEe6xd4N_ksHfNQ",
+      "name" : "actor_json_schema_FilePath"
+    }, {
+      "id" : "_nAvIAuSSEe6xd4N_ksHfNQ",
+      "name" : "actor_json_schema_Encoding"
+    }, {
+      "id" : "_nAvIA-SSEe6xd4N_ksHfNQ",
+      "name" : "actor_json_schema_XPathQuery"
+    } ]
+  } ]
+}

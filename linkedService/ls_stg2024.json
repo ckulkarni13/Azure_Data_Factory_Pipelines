@@ -1,0 +1,11 @@
+{
+    "name": "ls_stg2024",
+    "type": "Microsoft.DataFactory/factories/linkedservices",
+    "properties": {
+        "annotations": [],
+        "type": "AzureBlobFS",
+        "typeProperties": {
+            "url": "https://stgdemo7370.dfs.core.windows.net/"
+        }
+    }
+}
